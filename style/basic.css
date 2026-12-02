@@ -1,0 +1,49 @@
+* {
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    max-width: 100%;
+    background-color: rgb(97, 80, 78);
+    color: rgb(255, 255, 255);
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+header h3 {
+    margin-left: auto;
+}
+
+a {
+    color: white;
+    text-decoration: none; 
+}
+
+article h2, h3 {
+    padding: 5px;
+}
+
+article {
+    padding: 10px;
+}
+
+article h3, p {
+    margin: 30px;
+}
+
+h3 {
+    background-color: rgb(255, 96, 22);
+}
+
+p {
+    padding: 7px
+}
+
+footer {
+    background-color: rgb(49, 68, 88);
+    max-width: 100%;
+    margin: 0;
+}
